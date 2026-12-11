@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    float daily_wage, weekly_salary, total_salary = 0;
+    int weeks = 4;
+    int working_days = 5;
+    printf("Enter daily wage: ");
+    scanf("%f", &daily_wage);
+    printf("\nDaily Wage = %.2f\n\n", daily_wage);
+    weekly_salary = daily_wage * working_days;
+    for (int week = 1; week <= weeks; week++) {
+        printf("Week %d Salary = %.2f\n", week, weekly_salary);
+        total_salary += weekly_salary;
+    }
+    printf("\nTotal Salary = %.2f\n", total_salary);
+
+    return 0;
+}
